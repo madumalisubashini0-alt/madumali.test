@@ -1,0 +1,428 @@
+{
+  "format": 1,
+  "revision": 20,
+  "school": "専門学校ニホン国際ITカレッジ",
+  "students": [
+    {
+      "id": "a09829ad-4f6f-448f-b4e1-1b5623fdae5f",
+      "number": "24092",
+      "name": "SHOYIMOV QUVONCHBEK",
+      "kana": "ショイモフクヴォンチベク",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "6ac21297-448a-41c1-bd17-0cfd5d043783",
+          "classId": "82212a63-097b-45d5-89d1-3ccc005a5deb",
+          "start": "2026-12-31",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "4eed8b61-5284-4073-9ff3-495144ae113b",
+          "subjectId": "a4b12ecb-a9d4-4af8-b7fb-cbb10d65950c",
+          "start": "2026-12-31",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "f81732bc-16de-438b-a88f-c98bcb87bae0",
+      "number": "24137",
+      "name": "AAABBBCCC",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "e0b33814-5b90-43e5-875a-a1fa4655e3a4",
+          "classId": "82212a63-097b-45d5-89d1-3ccc005a5deb",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "866ca9fe-f529-4abe-a70a-34e46a5b62c3",
+          "subjectId": "a4b12ecb-a9d4-4af8-b7fb-cbb10d65950c",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "3de58b6f-c76c-47b8-be49-cc07ccaf387f",
+          "subjectId": "2fe22b78-07ff-4c60-b15a-cf02757f1147",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    }
+  ],
+  "classes": [
+    {
+      "id": "82212a63-097b-45d5-89d1-3ccc005a5deb",
+      "name": "3-1am",
+      "year": "2026"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "a4b12ecb-a9d4-4af8-b7fb-cbb10d65950c",
+      "code": "ａｂｃ７７",
+      "name": "システム開発",
+      "start": "2026-04-01",
+      "end": "2026-12-31"
+    },
+    {
+      "id": "2fe22b78-07ff-4c60-b15a-cf02757f1147",
+      "code": "ABCDE",
+      "name": "システム開発",
+      "start": "2026-04-01",
+      "end": "2026-12-31"
+    },
+    {
+      "id": "2c3a3557-95ed-4389-94df-24159c42bf62",
+      "code": "BBBBB",
+      "name": "NETWORK",
+      "start": "2026-04-01",
+      "end": "2026-12-31"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "e18e4da3-fc3f-4790-ac8a-d7f2e8c69a22",
+      "date": "2026-12-08",
+      "period": "AM2",
+      "classId": "82212a63-097b-45d5-89d1-3ccc005a5deb",
+      "subjectId": "a4b12ecb-a9d4-4af8-b7fb-cbb10d65950c",
+      "teacherId": "admin",
+      "state": "held",
+      "className": "3-1am",
+      "subjectName": "システム開発",
+      "teacherName": "管理者（確認用）"
+    },
+    {
+      "id": "95e72f8c-095e-4644-845e-48403a20394a",
+      "date": "2026-12-08",
+      "period": "AM1",
+      "classId": "82212a63-097b-45d5-89d1-3ccc005a5deb",
+      "subjectId": "a4b12ecb-a9d4-4af8-b7fb-cbb10d65950c",
+      "teacherId": "admin",
+      "state": "held",
+      "className": "3-1am",
+      "subjectName": "システム開発",
+      "teacherName": "管理者（確認用）"
+    }
+  ],
+  "attendance": {
+    "e18e4da3-fc3f-4790-ac8a-d7f2e8c69a22": {
+      "version": 1,
+      "records": {
+        "f81732bc-16de-438b-a88f-c98bcb87bae0": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        }
+      },
+      "updatedAt": "2026-12-08T05:56:20.445Z",
+      "updatedBy": "admin"
+    },
+    "95e72f8c-095e-4644-845e-48403a20394a": {
+      "version": 1,
+      "records": {
+        "f81732bc-16de-438b-a88f-c98bcb87bae0": {
+          "status": "absent",
+          "minutes": null,
+          "reason": ""
+        }
+      },
+      "updatedAt": "2026-12-08T05:56:46.827Z",
+      "updatedBy": "admin"
+    }
+  },
+  "holidays": [],
+  "users": [
+    {
+      "id": "admin",
+      "login": "admin",
+      "name": "管理者（確認用）",
+      "role": "admin",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    },
+    {
+      "id": "office",
+      "login": "office",
+      "name": "教務（確認用）",
+      "role": "office",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    },
+    {
+      "id": "teacher",
+      "login": "teacher",
+      "name": "教員（確認用）",
+      "role": "teacher",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    }
+  ],
+  "audit": [
+    {
+      "id": "a4a555ad-0e5b-46f9-b6ab-c67402983a46",
+      "time": "2026-12-08T01:48:34.330Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "JSON読込",
+      "target": "all",
+      "before": null,
+      "after": {
+        "students": 0,
+        "lessons": 0
+      },
+      "reason": "確認して復元"
+    },
+    {
+      "id": "75b5e507-751c-4de4-8720-10d1e65d345f",
+      "time": "2026-12-08T01:53:48.772Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ classes",
+      "target": "82212a63-097b-45d5-89d1-3ccc005a5deb",
+      "before": null,
+      "after": {
+        "id": "82212a63-097b-45d5-89d1-3ccc005a5deb",
+        "name": "3-1am",
+        "year": "2026"
+      },
+      "reason": ""
+    },
+    {
+      "id": "4165a2f0-f5f6-47ce-be73-5587c75eda91",
+      "time": "2026-12-08T01:56:23.763Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ subjects",
+      "target": "a4b12ecb-a9d4-4af8-b7fb-cbb10d65950c",
+      "before": null,
+      "after": {
+        "id": "a4b12ecb-a9d4-4af8-b7fb-cbb10d65950c",
+        "code": "ａｂｃ７７",
+        "name": "システム開発",
+        "start": "2026-04-01",
+        "end": "2026-12-31"
+      },
+      "reason": ""
+    },
+    {
+      "id": "324b5bed-cef5-46ad-aa38-4e9e18fd57cf",
+      "time": "2026-12-08T01:57:45.777Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ students",
+      "target": "a09829ad-4f6f-448f-b4e1-1b5623fdae5f",
+      "before": null,
+      "after": {
+        "id": "a09829ad-4f6f-448f-b4e1-1b5623fdae5f",
+        "number": "24092",
+        "name": "SHOYIMOV QUVONCHBEK",
+        "kana": "ショイモフクヴォンチベク",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "6ac21297-448a-41c1-bd17-0cfd5d043783",
+            "classId": "82212a63-097b-45d5-89d1-3ccc005a5deb",
+            "start": "2026-12-31",
+            "end": ""
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "4eed8b61-5284-4073-9ff3-495144ae113b",
+            "subjectId": "a4b12ecb-a9d4-4af8-b7fb-cbb10d65950c",
+            "start": "2026-12-31",
+            "end": ""
+          }
+        ]
+      },
+      "reason": ""
+    },
+    {
+      "id": "89a21db5-ba93-4da7-a704-67660009d282",
+      "time": "2026-12-08T02:02:34.563Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "授業",
+      "target": "e18e4da3-fc3f-4790-ac8a-d7f2e8c69a22",
+      "before": null,
+      "after": {
+        "id": "e18e4da3-fc3f-4790-ac8a-d7f2e8c69a22",
+        "date": "2026-12-08",
+        "period": "AM2",
+        "classId": "82212a63-097b-45d5-89d1-3ccc005a5deb",
+        "subjectId": "a4b12ecb-a9d4-4af8-b7fb-cbb10d65950c",
+        "teacherId": "admin",
+        "state": "held",
+        "className": "3-1am",
+        "subjectName": "システム開発",
+        "teacherName": "管理者（確認用）"
+      },
+      "reason": ""
+    },
+    {
+      "id": "27aeb5d6-61fd-4959-a4e1-029e76bef9b8",
+      "time": "2026-12-08T05:50:10.907Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ subjects",
+      "target": "2fe22b78-07ff-4c60-b15a-cf02757f1147",
+      "before": null,
+      "after": {
+        "id": "2fe22b78-07ff-4c60-b15a-cf02757f1147",
+        "code": "ABCDE",
+        "name": "システム開発",
+        "start": "2026-04-01",
+        "end": "2026-12-31"
+      },
+      "reason": ""
+    },
+    {
+      "id": "99d4495a-5d5d-41c3-adb9-13031574b9e8",
+      "time": "2026-12-08T05:50:43.314Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ students",
+      "target": "f81732bc-16de-438b-a88f-c98bcb87bae0",
+      "before": null,
+      "after": {
+        "id": "f81732bc-16de-438b-a88f-c98bcb87bae0",
+        "number": "24137",
+        "name": "AAABBBCCC",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "e0b33814-5b90-43e5-875a-a1fa4655e3a4",
+            "classId": "82212a63-097b-45d5-89d1-3ccc005a5deb",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "866ca9fe-f529-4abe-a70a-34e46a5b62c3",
+            "subjectId": "a4b12ecb-a9d4-4af8-b7fb-cbb10d65950c",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "3de58b6f-c76c-47b8-be49-cc07ccaf387f",
+            "subjectId": "2fe22b78-07ff-4c60-b15a-cf02757f1147",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ]
+      },
+      "reason": ""
+    },
+    {
+      "id": "d601f324-8272-4a6a-b251-9ee4ef4bd3ab",
+      "time": "2026-12-08T05:51:46.482Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ subjects",
+      "target": "2c3a3557-95ed-4389-94df-24159c42bf62",
+      "before": null,
+      "after": {
+        "id": "2c3a3557-95ed-4389-94df-24159c42bf62",
+        "code": "BBBBB",
+        "name": "NETWORK",
+        "start": "2026-04-01",
+        "end": "2026-12-31"
+      },
+      "reason": ""
+    },
+    {
+      "id": "20085c44-ce49-4b7b-a23a-48e2dd8c0beb",
+      "time": "2026-12-08T05:54:35.027Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "授業",
+      "target": "95e72f8c-095e-4644-845e-48403a20394a",
+      "before": null,
+      "after": {
+        "id": "95e72f8c-095e-4644-845e-48403a20394a",
+        "date": "2026-12-08",
+        "period": "AM1",
+        "classId": "82212a63-097b-45d5-89d1-3ccc005a5deb",
+        "subjectId": "a4b12ecb-a9d4-4af8-b7fb-cbb10d65950c",
+        "teacherId": "admin",
+        "state": "held",
+        "className": "3-1am",
+        "subjectName": "システム開発",
+        "teacherName": "管理者（確認用）"
+      },
+      "reason": ""
+    },
+    {
+      "id": "7777392d-06d1-4413-9283-4ef2cec438dd",
+      "time": "2026-12-08T05:56:20.444Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "出欠",
+      "target": "e18e4da3-fc3f-4790-ac8a-d7f2e8c69a22",
+      "before": {
+        "studentId": "f81732bc-16de-438b-a88f-c98bcb87bae0",
+        "status": "unset",
+        "minutes": null,
+        "reason": ""
+      },
+      "after": {
+        "studentId": "f81732bc-16de-438b-a88f-c98bcb87bae0",
+        "status": "present",
+        "minutes": 0,
+        "reason": ""
+      },
+      "reason": "初回入力"
+    },
+    {
+      "id": "c829f929-98b9-4a67-8663-eead889d42b3",
+      "time": "2026-12-08T05:56:46.827Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "出欠",
+      "target": "95e72f8c-095e-4644-845e-48403a20394a",
+      "before": {
+        "studentId": "f81732bc-16de-438b-a88f-c98bcb87bae0",
+        "status": "unset",
+        "minutes": null,
+        "reason": ""
+      },
+      "after": {
+        "studentId": "f81732bc-16de-438b-a88f-c98bcb87bae0",
+        "status": "absent",
+        "minutes": null,
+        "reason": ""
+      },
+      "reason": "初回入力"
+    }
+  ],
+  "closures": [],
+  "rules": [
+    {
+      "id": "v1",
+      "start": "2000-01-01",
+      "lateEvery": 3
+    }
+  ],
+  "periods": [
+    "AM1",
+    "AM2",
+    "PM1",
+    "PM2"
+  ],
+  "teacherEditOthers": false,
+  "backupDir": "JSONファイルとして保存",
+  "checklist": {}
+}
